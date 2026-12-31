@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>a letter for tjana</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&family=Caveat:wght@500;600&family=Montserrat:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <audio id="bg-music" loop preload="auto">
+        <source src="lagu-romantis.mp3" type="audio/mpeg">
+    </audio>
+
+    <!-- ==========================================
+         SCENE 1: AMPLOP UNDANGAN & KARTU FINE DINING
+         ========================================== -->
+    <section id="scene-1" class="scene scene-1-wrapper active">
+
+        <div class="scene-1-header" id="scene-1-header">
+            <h1>An Invitation</h1>
+            <p>for someone special</p>
+        </div>
+
+        <div class="envelope-popup-wrap">
+            <div class="envelope-stage" id="envelope-stage">
+
+                <div class="envelope" id="envelope">
+
+                    <div class="env-back"></div>
+
+                    <div class="invitation-card" id="invitation-card">
+                        <span class="card-kicker">FINE DINING INVITATION</span>
+                        <h2>An Evening<br>To Remember</h2>
+                        <div class="card-divider"></div>
+                        <p>A quiet table, good food, and something I want to share with you.</p>
+                    </div>
+
+                    <svg class="env-pocket-svg" viewBox="0 0 320 205" preserveAspectRatio="none" aria-hidden="true">
+                        <polygon points="0,205 160,96 320,205" fill="#d9f4f1"/>
+                        <polygon points="0,0 160,104 0,205" fill="#bfece7"/>
+                        <polygon points="320,0 160,104 320,205" fill="#a8e3dc"/>
+                    </svg>
+
+                    <div class="env-flap" id="env-flap">
+                        <svg viewBox="0 0 320 112" preserveAspectRatio="none" aria-hidden="true">
+                            <polygon points="0,0 320,0 160,112" fill="#e6f9f7" stroke="#96dbd3" stroke-width="1"/>
+                        </svg>
+                    </div>
+
+                    <button type="button" class="wax-seal" id="open-seal-btn" aria-label="Buka amplop">
+                        <span class="seal-emblem">❧</span>
+                    </button>
+
+                </div>
+            </div>
+        </div>
+
+        <p class="scene-1-hint" id="scene-1-hint">
+            Tap the wax seal to open
+        </p>
+
+    </section>
+
+
+    <!-- ==========================================
+         SCENE 2: 5 POLAROID FOTO BERTUMPUK
+         ========================================== -->
+    <section id="scene-2" class="scene scene-2-wrapper">
+
+        <div class="scene-2-header">
+            <h2>Photo Gallery</h2>
+            <p>a few moments that remind me of you</p>
+        </div>
+
+        <div class="polaroid-stage">
+            <div class="polaroid-stack" id="polaroid-stack">
+
+                <article class="polaroid active" data-index="0">
+                    <div class="polaroid-img" style="background-image: url('assets/image/1.jpg');"></div>
+                    <p class="polaroid-caption">"You always make my heart smile without even trying."</p>
+                </article>
+
+                <article class="polaroid" data-index="1">
+                    <div class="polaroid-img" style="background-image: url('assets/image/2.jpg');"></div>
+                    <p class="polaroid-caption">"Next to you is easily my favorite place in the world."</p>
+                </article>
+
+                <article class="polaroid" data-index="2">
+                    <div class="polaroid-img" style="background-image: url('assets/image/3.jpg');"></div>
+                    <p class="polaroid-caption">"Your laugh is literally my favorite melody."</p>
+                </article>
+
+                <article class="polaroid" data-index="3">
+                    <div class="polaroid-img" style="background-image: url('assets/image/4.jpg');"></div>
+                    <p class="polaroid-caption">"Every ordinary moment with you turns into a memory I keep."</p>
+                </article>
+
+                <article class="polaroid" data-index="4">
+                    <div class="polaroid-img" style="background-image: url('assets/image/5.jpg');"></div>
+                    <p class="polaroid-caption">"Thank you for simply being you. You're breathtaking."</p>
+                </article>
+
+            </div>
+        </div>
+
+        <div class="polaroid-controls">
+            <button type="button" class="circle-btn" id="prev-photo" aria-label="Foto sebelumnya">←</button>
+            <span class="photo-counter" id="photo-counter">1 / 5</span>
+            <button type="button" class="circle-btn" id="next-photo" aria-label="Foto berikutnya">→</button>
+        </div>
+
+        <div class="photo-dots" id="photo-dots">
+            <span class="dot active"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+            <span class="dot"></span>
+        </div>
+
+        <button type="button" class="sweet-next-btn" id="to-scene-3">
+            Read 100 little things I adore about you
+        </button>
+
+    </section>
+
+
+    <!-- ==========================================
+         SCENE 3: 100 THINGS WHY I'M IN LOVE WITH YOU
+         ========================================== -->
+    <section id="scene-3" class="scene scene-3-wrapper scrollable-scene">
+
+        <div class="scene-3-header">
+            <h2>100 Things</h2>
+            <p>why I'm in love with you</p>
+            <span class="scroll-note">Scroll down slowly...</span>
+        </div>
+
+        <div class="reasons-list" id="reasons-list"></div>
+
+        <div class="scene-3-footer">
+            <button type="button" class="sweet-next-btn show" id="to-scene-4">
+                Next →
+            </button>
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         SCENE 4: MEJA RESTORAN & PIRING (KURSOR GARPU)
+         ========================================== -->
+    <section id="scene-4" class="scene scene-4-wrapper fork-cursor-zone">
+
+        <div class="restaurant-table">
+            <div class="wine-glass-deco" aria-hidden="true"></div>
+
+            <div class="table-setting">
+                <div class="cutlery-deco fork-left" aria-hidden="true">
+                    <svg viewBox="0 0 36 220" width="32" height="190">
+                        <defs>
+                            <linearGradient id="goldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+                                <stop offset="0%" stop-color="#197870"/>
+                                <stop offset="50%" stop-color="#75eae0"/>
+                                <stop offset="100%" stop-color="#135e58"/>
+                            </linearGradient>
+                        </defs>
+                        <path d="M8,6 L11,6 L11,55 L14,55 L14,6 L17,6 L17,55 L20,55 L20,6 L23,6 L23,55 L26,55 L26,6 L29,6 L29,60 C29,76 22,82 21,92 L23,208 C23,214 14,214 14,208 L16,92 C15,82 8,76 8,60 Z" fill="url(#goldGrad)"/>
+                    </svg>
+                </div>
+
+                <div class="plate" id="proposal-plate">
+                    <div class="plate-inner">
+                        <h2 class="plate-question">May I be your<br>boyfriend?</h2>
+                        <p class="plate-hint">Click or swipe across the answer you don't want</p>
+
+                        <div class="choice-container">
+                            <button type="button" class="choice-item" id="choice-yes" aria-label="Coret Yes">
+                                <span class="handwriting-choice">Yes</span>
+                                <svg class="cross-svg" viewBox="0 0 120 50" aria-hidden="true">
+                                    <path d="M 6 30 Q 60 15 114 27" fill="none" stroke="#189187" stroke-width="5" stroke-linecap="round"/>
+                                </svg>
+                            </button>
+
+                            <div class="choice-divider" aria-hidden="true"></div>
+
+                            <button type="button" class="choice-item" id="choice-no" aria-label="Coret No">
+                                <span class="handwriting-choice">No</span>
+                                <svg class="cross-svg" viewBox="0 0 100 50" aria-hidden="true">
+                                    <path d="M 8 28 Q 50 18 92 29" fill="none" stroke="#189187" stroke-width="5" stroke-linecap="round"/>
+                                </svg>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="cutlery-deco knife-right" aria-hidden="true">
+                    <svg viewBox="0 0 36 220" width="32" height="190">
+                        <path d="M18,6 C25,18 27,55 24,105 L21,115 L23,208 C23,214 14,214 14,208 L16,115 L14,105 C14,60 14,22 18,6 Z" fill="url(#goldGrad)"/>
+                    </svg>
+                </div>
+            </div>
+
+            <button type="button" class="sweet-next-btn" id="to-scene-5">
+                Open Your Gift
+            </button>
+        </div>
+
+    </section>
+
+
+    <!-- ==========================================
+         SCENE 4B (CABANG CORET YES): "IT'S OKAY"
+         ========================================== -->
+    <section id="scene-its-okay" class="scene its-okay-scene">
+        <div class="its-okay-content">
+            <h2 class="okay-title">It's Okay</h2>
+            <p class="okay-subtext">
+                I really appreciate your honesty. Let's stay as good friends and keep making great memories together.
+            </p>
+        </div>
+    </section>
+
+
+    <!-- ==========================================
+         SCENE 5: BUKET DARI FOLDER & SURAT DI TENGAH
+         ========================================== -->
+    <section id="scene-5" class="scene scene-5-wrapper">
+        <div class="bouquet-scene">
+            <div class="bouquet-3d" id="bouquet-3d">
+                <img src="bouquet.png" alt="Bouquet" class="bouquet-image">
+
+                <button type="button" class="bouquet-note" id="bouquet-note" aria-label="Buka surat">
+                    <p>Thank you.</p>
+                </button>
+            </div>
+        </div>
+
+        <p class="scene-5-hint">Tap the note on the bouquet</p>
+
+        <div class="letter-modal hidden" id="letter-modal">
+            <div class="letter-card" id="letter-card">
+                <span class="card-kicker">A NOTE FOR YOU</span>
+                <h2>Thank You</h2>
+                <div class="card-divider center"></div>
+                <p>
+                    Thank you so much for saying yes and giving us a chance. Honestly, I was a bit nervous to confess, so hearing that you feel the same way really made my day. I’m really glad we’re on the same page now, and I’m looking forward to getting to know you even better and making great memories together. i love you tatjana.
+                </p>
+                <p class="date-reminder">
+                    <strong>Harap catat tanggalnya ya!</strong>
+                    <span id="today-date">1.1.2027</span>
+                </p>
+
+                <button type="button" class="reply-btn" id="reply-btn">
+                    Reply Message
+                </button>
+
+                <small class="tap-close-hint">Tap anywhere outside to close</small>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
